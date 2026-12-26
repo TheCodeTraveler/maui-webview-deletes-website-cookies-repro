@@ -23,11 +23,11 @@ The pages sign in and open the account page on their own. The app shows whether 
 
 | Case | `WebView.Cookies` | Android | iOS | Windows |
 | --- | --- | --- | --- | --- |
-| `empty` | Empty container | **Signed out** | Signed in | <WINDOWS: from CI> |
-| `app-cookie` | One cookie of the app | **Signed out** | Signed in | <WINDOWS: from CI> |
-| `no-cookies` | `null` (control) | Signed in | Signed in | <WINDOWS: from CI> |
-| `workaround` | Set to `null` after the first page | Signed in | Signed in | <WINDOWS: from CI> |
+| `empty` | Empty container | **Signed out** | Signed in | see CI |
+| `app-cookie` | One cookie of the app | **Signed out** | Signed in | see CI |
+| `no-cookies` | `null` (control) | Signed in | Signed in | see CI |
+| `workaround` | Set to `null` after the first page | Signed in | Signed in | see CI |
 
 Versions: .NET SDK 11.0.100, workload set 11.0.100.1, Microsoft.Maui.Controls 11.0.20. Android API 36.1 emulator, iOS 27.2 simulator.
 
-CI run: <CI_RUN_URL>
+CI runs: https://github.com/TheCodeTraveler/maui-webview-deletes-website-cookies-repro/actions
